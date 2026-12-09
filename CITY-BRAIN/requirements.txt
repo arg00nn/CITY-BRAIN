@@ -1,0 +1,7 @@
+streamlit>=1.36
+folium>=0.17
+streamlit-folium>=0.22
+osmnx>=2.0
+geopandas>=1.0
+pandas>=2.2
+shapely>=2.0

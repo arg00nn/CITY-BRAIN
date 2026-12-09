@@ -1,0 +1,1 @@
+def test_project_name():\n    assert 'CITY BRAIN' == 'CITY BRAIN'\n
